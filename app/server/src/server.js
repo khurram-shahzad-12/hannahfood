@@ -36,7 +36,7 @@ const userSockets = new Map();
 const app = express();
 let io;
 const corsOptions = {
-  origin: ['http://localhost:3000', 'https://localhost:8000', 'http://localhost', 'http://test.sdw-ds.com','https://test.sdw-ds.com'],
+  origin: ['http://localhost:3000', 'https://localhost:8000', 'http://localhost', 'http://hannahfoods.sdw-ds.com','https://test.sdw-ds.com'],
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization']
