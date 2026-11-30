@@ -1,0 +1,24 @@
+[
+  {
+    "startDate": "2020-02-01",
+    "endDate": "2024-12-20",
+    "addressLines": [
+      "Raymond House",
+      "4 Garnett Place, Skelmersdale",
+      "WN8 9UB",
+      "01695 51400"
+    ],
+    "footer": "All products remain property of Hannah Food Service until payment has been made in full"
+  },
+  {
+    "startDate": "2024-12-21",
+    "endDate": null,
+    "addressLines": [
+      "Raymond House",
+      "4 Garnett Place, Skelmersdale",
+      "WN8 9UB",
+      "01695 51400"
+    ],
+    "footer": "All products remain property of Hannah Food Service until payment has been made in full"
+  }
+]
