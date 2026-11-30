@@ -920,8 +920,8 @@ const generateCustomerStatementPDF = async (invoiceIDList) => {
                     [{text: `Date: ${DATE.format(momentFormat)}`,decoration:"underline", bold:true}],{text: "\n"},
                     [{text: "Our Bank Details",fontSize:12, bold:true,decoration:"underline"}],
                     [{text: "Account Name: Hannah Food Service"}],
-                    [{text: "Account Number: 0000000"}],
-                    [{text: "Sort Code: 00-00-00"}],
+                    [{text: "Account Number: 10121218"}],
+                    [{text: "Sort Code: 16 27 22"}],
                     ]
                 }
             ]

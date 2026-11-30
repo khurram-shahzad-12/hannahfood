@@ -4,14 +4,14 @@ const appConfig = {
     development: {
         companyName: 'Hannah Food Service',
         logo: 'public/testserver_logo.jpg',
-        email:'sales@hannafoods.com',
+        email:'G.Hannah@hannahfoods.co.uk',
         phone: '01695 51400',
         address: 'Raymond House, 4 Garnett Place, Skelmersdale, WN8 9UB, UK',
     },
     production: {
         companyName: 'Hannah Food Service',
         logo: 'public/testserver_logo.jpg',
-        email:'sales@hannafoods.com',
+        email:'G.Hannah@hannahfoods.co.uk',
         phone: '01695 51400',
         address: 'Raymond House, 4 Garnett Place, Skelmersdale, WN8 9UB, UK',
     }

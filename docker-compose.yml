@@ -113,7 +113,7 @@ services:
     env_file:
       - ./routeplanner/.env
     environment:
-      MONGO_URI: mongodb://mongodb:27017/spice_direct
+      MONGO_URI: mongodb://mongodb:27017/hannah_food
     expose:
       - "5000"
     restart: always
