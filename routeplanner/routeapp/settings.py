@@ -27,7 +27,7 @@ SECRET_KEY = 'django-insecure-r9bmrj*k9bbq0335*#64b2#g=wgm(f4b-!m(nl@*o(*8%yamql
 DEBUG = True
 
 ALLOWED_HOSTS = [
-    'test.spicedirectwholesale.co.uk',
+    'hannahfoods.sdw-ds.com',
     'spicedirectwholesale.co.uk',
     'www.spicedirectwholesale.co.uk',
     'staff.spicedirectwholesale.co.uk',
